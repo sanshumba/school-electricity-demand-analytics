@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.py[cod]
+.DS_Store
+data/
+outputs/
+logs/
+/reviewer_results/
+!final_frozen/reviewer_results/
+/forecasting_results.zip
+/RERUN_RESULTS.zip
+/REVIEWER_RESULTS.zip

@@ -1,0 +1,1 @@
+Integration script records the main table and figure changes. Run on a copy of the pre-review Manuscript_Adjusted_LaTeX source with reviewer_results extracted beside main.tex. Requires pandas, numpy and matplotlib. Final editorial changes are in the delivered final LaTeX source; this script is not a full manuscript build.

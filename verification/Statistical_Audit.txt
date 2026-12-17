@@ -1,0 +1,7 @@
+Direct comparisons: 24 72 omitted 0 errors []
+All 18 tie-breaking 18 54 omitted 0 errors []
+Fourteen non-identical 14 42 omitted 4 errors []
+Adaptive contrasts on 21 63 omitted 0 errors []
+
+Scope: positional numerical comparison of estimates and bounds, not independent bootstrap reproduction or row-label validation.
+Remaining: external DOI metadata, other tables, visual review, author declarations.
